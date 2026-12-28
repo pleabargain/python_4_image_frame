@@ -1,3 +1,5 @@
+> **Status: effectively archived (2026-12-28).** This project was interesting at the time and is kept here for reference. It is no longer maintained, and its dependencies and APIs may be out of date. Review the code and dependencies before reuse. Never commit secrets: keep values in a local `.env` and commit only `.env.example`.
+
 # url for this repo
 
 https://github.com/pleabargain/python_4_image_frame
